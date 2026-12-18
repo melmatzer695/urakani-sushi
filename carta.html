@@ -1,8 +1,7 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Urakani Sushi, carta completa</title>
 <script src="./support.js"></script>
 </head>
@@ -107,6 +106,10 @@ a[style*="99px"]:hover,.c-wa:hover,.c-more:hover{transform:translateY(-2px);filt
 .c-pp .c-go:hover{background:#fff;color:#0d0a0f;border-color:#fff}
 @media(max-width:860px){.c-st{min-width:152px}.c-st button{width:44px;height:44px}.c-ln-b button{width:44px;height:44px}.c-ln{grid-template-columns:minmax(0,1fr) auto}.c-ln-b{grid-column:1/-1;justify-content:flex-end}}
 @media(prefers-reduced-motion:reduce){a:hover,button:hover{transform:none!important}.u-logo{transition:none}}
+
+a,button,summary,[role=button]{transition:transform .18s,filter .18s,box-shadow .18s,background-color .18s,color .18s,opacity .18s}
+@media(hover:hover){a:not(.u-logo):hover{filter:brightness(1.18)}button:not(:disabled):not(.u-ar):not(.u-side):hover{filter:brightness(1.1)}.u-nl:hover{filter:none}a[href]:not([class]):hover,a[style*="text-decoration: none"]:not(.u-nl):hover{transform:translateY(-1px);filter:brightness(1.25);text-decoration:underline!important}}
+@media(prefers-reduced-motion:reduce){a,button{transition:none!important}}
 </style>
 </helmet>
 <div style="position: relative; isolation: isolate; background: #0d0a0f; color: #ffffff; font: 16px/1.6 Poppins, system-ui, sans-serif; overflow-x: clip; min-height: 100%">
